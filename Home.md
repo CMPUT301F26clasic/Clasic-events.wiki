@@ -29,6 +29,12 @@ Our storyboard illustrates the intended user experience and navigation flow thro
 Our CRC cards outline the primary classes in our application, including their responsibilities and collaborators. These cards helped guide our initial object-oriented design and application architecture.
 * [View CRC Cards](https://github.com/CMPUT301F26clasic/Clasic-events/wiki/CRC-Cards)
 
+### UML Diagram
+The following UML class diagram illustrates the structure and architecture of the Clasic-events application. It provides a visual representation of the classes within the application, their attributes, methods, and relationships.
+
+The diagram helps demonstrate how the different components of the application interact and how the overall system is organized.
+* [View CRC Cards](https://github.com/CMPUT301F26clasic/Clasic-events/wiki/UML-Diagram)
+
 ## Project Wiki
 For additional information about the project, design decisions, implementation details, and development documentation, visit our [GitHub Wiki](https://github.com/CMPUT301F26clasic/Clasic-events/wiki).
 
