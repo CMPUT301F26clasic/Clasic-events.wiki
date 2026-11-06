@@ -31,3 +31,15 @@ Our CRC cards outline the primary classes in our application, including their re
 
 ## Project Wiki
 For additional information about the project, design decisions, implementation details, and development documentation, visit our [GitHub Wiki](https://github.com/CMPUT301F26clasic/Clasic-events/wiki).
+
+## AI Usage
+Our team used AI tools to help with parts of this project. All AI-assisted code was reviewed, tested, and edited by the team member responsible for it. Files with AI help include a citation comment at the top, for example:
+
+`// Parts of this file were written with help from Claude (Anthropic), 2026-11-03`
+
+| Tool | How it was used |
+| :--- | :--- |
+| Claude (Anthropic) | Help writing Compose screens, view models, and tests; resolving Git merge conflicts; explaining Firestore usage |
+| ChatGPT (OpenAI) | Suggested UI and function layouts for some screens (e.g. Register Campsite screen) |
+| GitHub Copilot | Code autocompletion in Android Studio |
+| Gemini (Google) | Debugging build and Gradle errors |
