@@ -2,7 +2,6 @@
 
 Here are the UI mockups for clasiCampsite, grouped by who uses each screen. The app screens are built to match these.
 
-<img width="1200" alt="clasiCampsite mockup overview" src="https://github.com/CMPUT301F26clasic/Clasic-events/blob/manush/docs/mockups/screens/00-overview.png?raw=true" />
 
 ### Entrant
 
