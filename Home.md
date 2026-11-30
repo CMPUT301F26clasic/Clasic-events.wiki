@@ -1,7 +1,7 @@
 # Welcome to the Clasic-events wiki!
 
 ## Project Description
-**Clasic-events** is an Android application designed to facilitate event registration through a lottery-based system. The application aims to provide users with a fair and accessible way to register for events, while allowing organizers to manage events and participant selection.
+**Clasic-events** is an Android application designed to facilitate campsite registration through a lottery-based system. The application aims to provide users with a fair and accessible way to register for campsites, while allowing organizers to manage those campsites and participant selection.
 
 ## Team Members
 
