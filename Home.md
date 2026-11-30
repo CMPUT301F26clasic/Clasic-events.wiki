@@ -106,3 +106,11 @@ Our team used AI tools to help with parts of this project. All AI-assisted code 
 | GitHub Copilot | Code autocompletion in Android Studio |
 | Gemini (Google) | Debugging build and Gradle errors |
 ```[cite: 280, 281]
+
+### Google Gemini Usage:
+**Estimated Comprehensiveness:** Moderate for Part 4 user stories, bug fixes, tests, and meeting summary formatting. All generated code was reviewed, integrated, and tested by team before committing.
+
+| Date | Prompt / Subject | Output Used |
+| :--- | :--- | :--- |
+| 2026-11-30 | "I want to add notifications when campsite is won or lost (#5), owner booked dates (#25), and owner past/active/cancelled reservations (#26)" | Generated `OwnerCampsiteScheduleScreen.kt`, `NotificationScreen.kt` UI updates, `DatabaseController.kt` notification helpers, `LotteryManagementScreen.kt` draw/notify button. |
+| 2026-11-30 | "fix shared lottery draw/booking, post-draw/owner joins" | Generated `AdminCampsitesViewModel.kt` / `AdminCampsitesScreen.kt` removal flow, shared lottery draw/winner booking methods.|
