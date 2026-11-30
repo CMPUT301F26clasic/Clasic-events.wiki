@@ -77,6 +77,20 @@ The diagram helps demonstrate how the different components of the application in
   - Complete remaining features (`#24` lottery draw persistence, `#33`/`#34` owner waitlist notifications, `#39` admin campsite removal, `#15`/`#19` QR codes, `#23` lottery capacity, `#36`/`#67`/`#47`/`#45` messaging/logs, and `#66` written reviews) by Friday so Saturday is dedicated to UI polish, UML/CRC updates, and final review.
   - All team members must submit the mandatory Part 4 peer review form.
 
+### November 28, 2026 — Final Feature Check-In & Task Delegation
+- **Pull Requests & Code Status:**
+  - Dhavanil completed his assigned user stories (`#69` shared lottery and `#71` admin review removal) and prepared PRs for merging.
+  - Audited `project-part-4` against the GitHub Kanban board to sync completed code (`#5`, `#16`, `#25`, `#26`, `#27`, `#28`, `#29`, `#32`, `#35`, `#69`, `#70`, `#71`) to *Done* and close duplicate issue `#68`.
+- **Remaining Task Delegation:**
+  - **Messaging (`#36`, `#67`, `#47`):** Keya confirmed taking on owner-to-entrant messaging (`#36`) alongside the messaging stories.
+  - **QR Codes (`#15`, `#19`):** Emery confirmed he will implement QR code scanning and generation next.
+  - **Color Blind Mode:** Evan completed his current commits and will finalize the color-blind-friendly palette once the final UI colors are set.
+  - **Other Open Stories:** Identified remaining items to finish or wrap up (`#23` lottery capacity, `#24` saving drawn winners, `#33`/`#34` owner waitlist notifications, `#39` admin campsite removal, `#45` notification logs, and `#66` written reviews).
+- **Pre-Submission Quality & Documentation Checklist:**
+  - **KDoc Documentation:** Dhavanil updated KDoc headers and comments across source files to address Part 3 feedback; team members to review remaining files.
+  - **Test Traceability:** Standardized labeling tests with their corresponding user story numbers (deciding between `#XX` vs. `US XX.XX.XX`).
+  - **Sprint Notes & Final Review:** Compile lab and meeting notes into the repository/Wiki, aim to finish all user stories by end of day Friday, dedicate Saturday to UI polish and CRC/UML updates, and hold one final team check-in before submission.
+
 ## Project Wiki
 For additional information about the project, design decisions, implementation details, and development documentation, visit our [GitHub Wiki](https://github.com/CMPUT301F26clasic/Clasic-events/wiki).
 
