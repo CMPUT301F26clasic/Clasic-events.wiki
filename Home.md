@@ -97,6 +97,16 @@ For additional information about the project, design decisions, implementation d
 ## AI Usage
 Our team used AI tools to help with parts of this project. All AI-assisted code was reviewed, tested, and edited by the team member responsible for it. Files with AI help include a citation comment at the top, for example:
 
+## Google Gemini Usage
+
+**Estimated Comprehensiveness:** Moderate for Part 4 user stories, bug fixes, tests, and meeting summary formatting. All generated code was reviewed, integrated, and tested by the team before committing.
+
+| Date | Prompt / Subject | Output Used |
+| :--- | :--- | :--- |
+| 2026-11-30 | "I want to add notifications when campsite is won or lost (#5), owner booked dates (#25), and owner past/active/cancelled reservations (#26)" | Generated `OwnerCampsiteScheduleScreen.kt`, `NotificationScreen.kt` UI updates, `DatabaseController.kt` notification helpers, and `LotteryManagementScreen.kt` draw/notify button. |
+| 2026-11-30 | "fix shared lottery draw/booking, post-draw/owner joins" | Generated `AdminCampsitesViewModel.kt` / `AdminCampsitesScreen.kt` removal flow, and shared lottery draw/winner booking methods. |
+
+
 `// Parts of this file were written with help from Claude (Anthropic), 2026-11-03`
 
 | Tool | How it was used |
@@ -106,12 +116,3 @@ Our team used AI tools to help with parts of this project. All AI-assisted code 
 | GitHub Copilot | Code autocompletion in Android Studio |
 | Gemini (Google) | Debugging build and Gradle errors |
 ```[cite: 280, 281]
-
-## Google Gemini Usage
-
-**Estimated Comprehensiveness:** Moderate for Part 4 user stories, bug fixes, tests, and meeting summary formatting. All generated code was reviewed, integrated, and tested by the team before committing.
-
-| Date | Prompt / Subject | Output Used |
-| :--- | :--- | :--- |
-| 2026-11-30 | "I want to add notifications when campsite is won or lost (#5), owner booked dates (#25), and owner past/active/cancelled reservations (#26)" | Generated `OwnerCampsiteScheduleScreen.kt`, `NotificationScreen.kt` UI updates, `DatabaseController.kt` notification helpers, and `LotteryManagementScreen.kt` draw/notify button. |
-| 2026-11-30 | "fix shared lottery draw/booking, post-draw/owner joins" | Generated `AdminCampsitesViewModel.kt` / `AdminCampsitesScreen.kt` removal flow, and shared lottery draw/winner booking methods. |
