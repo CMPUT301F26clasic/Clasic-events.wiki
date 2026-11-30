@@ -10,6 +10,6 @@ Class diagram for clasiCampsite. It shows every class in the app: the Compose sc
 - The notes on the right explain the design patterns used: Roles, Service layer (Facade), pure model rules, MVVM, Observer, Singleton, state hoisting, dependency injection by parameter and Adapter.
 - The editable draw.io file is `docs/uml/clasic-uml-v4.drawio` in the repo.
 
-[![UML class diagram](https://github.com/CMPUT301F26clasic/Clasic-events/blob/manush/docs/uml/clasic-uml-v4.png?raw=true)](https://github.com/CMPUT301F26clasic/Clasic-events/blob/manush/docs/uml/clasic-uml-v4.png?raw=true)
+[![[UML class diagram](https://github.com/CMPUT301F26clasic/Clasic-events/blob/main/docs/uml/clasic-uml-v4.png?raw=true)](https://github.com/CMPUT301F26clasic/Clasic-events/blob/main/docs/uml/clasic-uml-v4.png?raw=true)](https://github.com/CMPUT301F26clasic/Clasic-events/blob/main/docs/uml/clasic-uml-v4.png?raw=true)
 
 *Click the diagram to open it full size.*
