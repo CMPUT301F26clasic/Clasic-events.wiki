@@ -107,7 +107,7 @@ Our team used AI tools to help with parts of this project. All AI-assisted code 
 | Gemini (Google) | Debugging build and Gradle errors |
 ```[cite: 280, 281]
 
-### Google Gemini Usage:
+## Google Gemini Usage:
 **Estimated Comprehensiveness:** Moderate for Part 4 user stories, bug fixes, tests, and meeting summary formatting. All generated code was reviewed, integrated, and tested by team before committing.
 
 | Date | Prompt / Subject | Output Used |
